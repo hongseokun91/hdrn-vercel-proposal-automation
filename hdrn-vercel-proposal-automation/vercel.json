@@ -1,13 +1,1 @@
-{
-  "functions": {
-    "api/**/*.js": {
-      "maxDuration": 60
-    }
-  },
-  "crons": [
-    {
-      "path": "/api/proposal/cron",
-      "schedule": "*/10 * * * *"
-    }
-  ]
-}
+{}
