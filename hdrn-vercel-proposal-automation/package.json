@@ -1,0 +1,15 @@
+{
+  "name": "hdrn-vercel-proposal-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "export-env": "node scripts/export-env-from-manifest.mjs",
+    "test-run": "node scripts/test-run-local.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {}
+}
