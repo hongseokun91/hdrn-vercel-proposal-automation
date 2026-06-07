@@ -1,0 +1,17 @@
+name: HDRN Proposal Auto
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+jobs:
+  trigger-proposal-automation:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Trigger Vercel proposal automation
+        run: |
+          curl -sS --fail -X POST "https://hdrn-vercel-proposal-automation.vercel.app/api/proposal/run" \
+            -H "x-proposal-secret: ${{ secrets.PROPOSAL_WEBHOOK_SECRET }}" \
+            -H "Content-Type: application/json"
